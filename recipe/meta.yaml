@@ -3,7 +3,7 @@
 
 package:
   name: r-assertive.files
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: be6adda6f18a0427449249e44c2deff4444a123244b16fe82c92f15d24faee0a
 
 build:
-  number: 1007
+  number: 1008
   noarch: generic
   rpaths:
     - lib/R/lib/
